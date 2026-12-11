@@ -9,7 +9,7 @@
 
 [简体中文][readme-schinese] | **繁體中文** | [Modrinth][project-modrinth-tchinese]
 
-[readme-schinese]: READMEs/README.zh-hans.md
+[readme-schinese]: ../README.md
 [project-modrinth-tchinese]: https://modrinth.com/resourcepack/bfmod-cntr-project-tchinese
 
 </div>
