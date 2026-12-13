@@ -8,7 +8,7 @@
     "sodium.console.corrupt_config.console.title": "Sodium 无法加载配置文件",
     "sodium.console.corrupt_config.message.body": "尝试加载配置文件时发生问题。这可能是由于文件在磁盘上已损坏，或尝试手动编辑文件所导致的。\n\n如果继续，配置文件将恢复为已知正常的默认值，并且你将丢失此后对“视频设置”所做的所有更改。\n\n有关该错误的更多信息，请查看日志文件。",
     "sodium.console.corrupt_config.message.title": "无法加载配置文件",
-    "sodium.console.game_restart": "必须重新启动游戏才能应用部分视频设置！",
+    "sodium.console.game_restart": "部分视频设置必须重新启动游戏才能应用！",
     "sodium.option_impact.extreme": "极高",
     "sodium.option_impact.high": "高",
     "sodium.option_impact.low": "低",

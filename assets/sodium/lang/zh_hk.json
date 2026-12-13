@@ -8,7 +8,7 @@
     "sodium.console.corrupt_config.console.title": "Sodium 無法加載配置文件",
     "sodium.console.corrupt_config.message.body": "嘗試加載配置文件時發生問題。這可能是由於文件在磁盤上已損壞，或嘗試手動編輯文件所導致的。\n\n如果繼續，配置文件將恢復為已知正常的預設值，並且你將丟失此後對「顯示設定」所做的所有更改。\n\n有關該錯誤的更多資訊，請查看日誌文件。",
     "sodium.console.corrupt_config.message.title": "無法加載配置文件",
-    "sodium.console.game_restart": "必須重新啟動遊戲才能應用部分顯示設定！",
+    "sodium.console.game_restart": "部分顯示設定必須重新啟動遊戲才能應用！",
     "sodium.option_impact.extreme": "極高",
     "sodium.option_impact.high": "高",
     "sodium.option_impact.low": "低",

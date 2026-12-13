@@ -8,7 +8,7 @@
     "sodium.console.corrupt_config.console.title": "Sodium 無法載入設定檔",
     "sodium.console.corrupt_config.message.body": "嘗試載入設定檔時發生問題。這可能是由於文件在磁碟上已損壞，或嘗試手動編輯文件所導致的。\n\n如果繼續，設定檔將復原為已知正常的預設值，並且你將遺失此後對「顯示設定」所做的所有更改。\n\n有關該錯誤的更多資訊，請查看日誌檔案。",
     "sodium.console.corrupt_config.message.title": "無法載入設定檔",
-    "sodium.console.game_restart": "必須重新啟動遊戲才能應用部分顯示設定！",
+    "sodium.console.game_restart": "部分顯示設定必須重新啟動遊戲才能應用！",
     "sodium.option_impact.extreme": "極高",
     "sodium.option_impact.high": "高",
     "sodium.option_impact.low": "低",
