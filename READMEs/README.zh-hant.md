@@ -22,7 +22,6 @@
 - 為 BlockFront 及官方戰役包添加了帶自訂字型（[MStiffHei HK][mstiffhei-hk]）的繁體中文（台灣 / 香港特別行政區）翻譯。
 - 為 Sodium 添加了中文翻譯。
 - 修正了原文中的部分拼寫、語法。
-- 格式化了遊戲內的中文。
 
 [hyliliangheij]: https://www.hanyi.com.cn/productdetail.php?id=589
 [mstiffhei-hk]: https://www.onlinewebfonts.com/download/

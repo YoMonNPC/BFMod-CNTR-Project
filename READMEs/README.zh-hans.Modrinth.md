@@ -21,7 +21,6 @@
 - 为 BlockFront 及官方战役包添加了带自定义字体（[汉仪力量黑简][hyliliangheij]）的简体中文（中国大陆）翻译。
 - 为 Sodium 添加了中文翻译。
 - 修正了原文中的部分拼写、语法。
-- 格式化了游戏内的中文。
 
 [hyliliangheij]: https://www.hanyi.com.cn/productdetail.php?id=589
 [mstiffhei-hk]: https://www.onlinewebfonts.com/download/
