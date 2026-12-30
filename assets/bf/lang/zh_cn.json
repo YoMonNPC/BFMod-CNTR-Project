@@ -380,7 +380,7 @@
     "bf.container.profile.popup.rank": "下一军衔：%s",
     "bf.container.profile.skill.elite.tooltip": "最高技术段位，由评分最高的活跃玩家保持。",
     "bf.container.profile.skill.hidden.tooltip": "该玩家隐藏了技术段位。",
-    "bf.container.profile.skill.hidden": "技术已隐藏",
+    "bf.container.profile.skill.hidden": "段位已隐藏",
     "bf.container.profile.skill.own.hidden.tooltip": "对其他玩家隐藏。",
     "bf.container.profile.skill.self.hidden.tooltip": "你已选择不查看自己的技术段位。",
     "bf.container.profile.skill.tooltip": "你的技术段位取决于对局表现和目标贡献。",
